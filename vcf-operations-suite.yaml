@@ -1,0 +1,12 @@
+name: vcf-operations-suite
+display_name: VCF 9 Operations Suite (MCP)
+author: kasture-rohit
+description: A professional suite of MCP skills for VCF 9, including LCM pre-checks, ISO compliance auditing, and ESG/Sustainability reporting.
+repository: https://github.com/kasture-rohit/vcf-openclaw-skills
+homepage: https://clawhub.ai/kasture-rohit
+tags:
+  - vcf
+    - mcp
+      - vmware
+        - security
+          - sustainability
